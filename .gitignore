@@ -1,0 +1,8 @@
+# Ignorar configuraciones locales de Obsidian (pestañas abiertas, layouts)
+.obsidian/workspace*
+.obsidian/graph.json
+
+# Ignorar basura del sistema operativo y papelera de Obsidian
+.trash/
+.DS_Store
+Thumbs.db
